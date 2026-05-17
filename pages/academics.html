@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Academics page for Bright Future School including primary, secondary and higher secondary programs." />
+  <meta name="keywords" content="school courses, academics, primary education, secondary education, smart classes" />
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-QIi+EiK/2rP+vKgOFnBip3xYoNv7XYlVb0aQJHRnTcKjNz7rBJj8B5NaWzA9Px17Jfs0PEhzk9vPgkm1M4UqSA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <title>Academics | Bright Future School</title>
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container nav-wrap">
+      <a href="../index.html" class="logo">Bright Future School</a>
+      <nav class="navbar" id="navbar">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="academics.html" class="active">Academics</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero academics-hero reveal">
+      <div class="container text-center">
+        <span class="section-label">Academics</span>
+        <h1>Programs designed to build academic excellence and personal success.</h1>
+      </div>
+    </section>
+
+    <section class="section container reveal">
+      <div class="tabs">
+        <button class="tab-button active" data-target="primary">Primary</button>
+        <button class="tab-button" data-target="secondary">Secondary</button>
+        <button class="tab-button" data-target="higher">Higher Secondary</button>
+        <button class="tab-button" data-target="technology">Smart Classes</button>
+        <button class="tab-button" data-target="sports">Sports</button>
+      </div>
+      <div class="tab-content" id="tabContent">
+        <article class="course-panel active" id="primary">
+          <h2>Primary Education</h2>
+          <p>Foundational learning focused on literacy, numeracy, and creativity for early learners. Our primary program encourages curiosity and develops strong study habits.</p>
+          <ul>
+            <li><i class="fas fa-check"></i> Multi-sensory learning spaces</li>
+            <li><i class="fas fa-check"></i> Small-group teaching support</li>
+            <li><i class="fas fa-check"></i> STEAM-based activities</li>
+          </ul>
+        </article>
+        <article class="course-panel" id="secondary">
+          <h2>Secondary Education</h2>
+          <p>Curriculum aligned with advanced critical thinking and academic integrity. Students explore sciences, languages, and social studies in dynamic, real-world projects.</p>
+          <ul>
+            <li><i class="fas fa-check"></i> Comprehensive exam preparation</li>
+            <li><i class="fas fa-check"></i> Mentorship and enrichment workshops</li>
+            <li><i class="fas fa-check"></i> Leadership and values education</li>
+          </ul>
+        </article>
+        <article class="course-panel" id="higher">
+          <h2>Higher Secondary</h2>
+          <p>Advanced streams with focused academic and career pathways. Students receive counseling, research opportunities, and university readiness support.</p>
+          <ul>
+            <li><i class="fas fa-check"></i> STEM and humanities specializations</li>
+            <li><i class="fas fa-check"></i> College and career guidance</li>
+            <li><i class="fas fa-check"></i> Capstone research projects</li>
+          </ul>
+        </article>
+        <article class="course-panel" id="technology">
+          <h2>Computer Lab & Smart Classes</h2>
+          <p>State-of-the-art technology ensures students learn with the latest tools. Smart boards, coding modules, and digital labs bring subjects to life.</p>
+          <ul>
+            <li><i class="fas fa-check"></i> Interactive smart classrooms</li>
+            <li><i class="fas fa-check"></i> Coding, robotics, and digital literacy</li>
+            <li><i class="fas fa-check"></i> Virtual learning experiences</li>
+          </ul>
+        </article>
+        <article class="course-panel" id="sports">
+          <h2>Sports & Extracurricular Activities</h2>
+          <p>Physical education and extracurricular programs that promote teamwork, fitness, and wellbeing. A balanced schedule helps students thrive.</p>
+          <ul>
+            <li><i class="fas fa-check"></i> Basketball, football, swimming</li>
+            <li><i class="fas fa-check"></i> Music, drama, art clubs</li>
+            <li><i class="fas fa-check"></i> Inter-school tournaments</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="course-cards section bg-light reveal">
+      <div class="container text-center">
+        <span class="section-label">Program Highlights</span>
+        <h2>Explore our academic and enrichment pathways.</h2>
+      </div>
+      <div class="container grid grid-3 gap-sm">
+        <article class="card reveal">
+          <i class="fas fa-book-reader fa-2x"></i>
+          <h3>Creative Curriculum</h3>
+          <p>Balanced lessons and projects to build knowledge and creativity.</p>
+        </article>
+        <article class="card reveal">
+          <i class="fas fa-microscope fa-2x"></i>
+          <h3>Science Innovation</h3>
+          <p>Hands-on labs and science clubs drive curiosity and experiments.</p>
+        </article>
+        <article class="card reveal">
+          <i class="fas fa-hands-helping fa-2x"></i>
+          <h3>Character Growth</h3>
+          <p>Values education, mentorship, and leadership programs.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section">
+    <div class="container grid grid-3 gap-sm footer-grid">
+      <div>
+        <a href="../index.html" class="footer-logo">Bright Future School</a>
+        <p>Modern education that prepares students for tomorrow with care and ambition.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><i class="fas fa-map-marker-alt"></i> 45 Hillcrest Ave, New Town</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</p>
+        <p><i class="fas fa-envelope"></i> info@brightfuture.school</p>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Bright Future School. All rights reserved.</p>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+  <script src="../js/main.js"></script>
+</body>
+</html>
